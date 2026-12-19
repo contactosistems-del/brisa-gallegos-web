@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Brisa Gallegos A. · Territorio, organización y cercanía</title>
-<meta name="description" content="Brisa Gallegos A. · Socióloga, luchadora social y enlace distrital en el Distrito 02 de la Ciudad de México. Territorio, organización y cercanía con la gente.">
+<meta name="description" content="Soy Brisa Gallegos A., socióloga, luchadora social y enlace distrital en el Distrito 02 de la Ciudad de México. Territorio, organización y cercanía con la gente.">
 <meta name="theme-color" content="#651D32">
 <link rel="canonical" href="{{URL}}/">
 <meta property="og:type" content="website">
@@ -26,128 +26,176 @@
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:var(--ink);font:16.5px/1.65 Montserrat,system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{line-height:1.08;margin:0}
-h2{font:700 clamp(30px,4vw,44px)/1.1 "Playfair Display",Georgia,serif}
-.eti{display:block;font-weight:700;font-size:14px;color:var(--vino);margin-bottom:12px}
+h2{font:700 clamp(30px,4vw,44px)/1.12 "Playfair Display",Georgia,serif}
+.eti{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;color:var(--vino);margin-bottom:14px}
+.eti::before{content:"";width:28px;height:2px;background:currentColor}
 img{display:block;max-width:100%}a{color:inherit}
 .in{max-width:1200px;margin:0 auto;padding:0 22px}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}.rv.si{opacity:1;transform:none}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}.rv.si{opacity:1;transform:none}
+.rv.d1{transition-delay:.12s}.rv.d2{transition-delay:.24s}.rv.d3{transition-delay:.36s}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}}
 :focus-visible{outline:3px solid #c98aa0;outline-offset:3px}
+.salto{position:absolute;left:-999px;top:8px;z-index:50;background:#fff;padding:10px 14px;border-radius:10px}.salto:focus{left:8px}
 </style>
 </head>
 <body>
-<a href="#quien" style="position:absolute;left:-999px" onfocus="this.style.left='8px'">Saltar al contenido</a>
+<a class="salto" href="#quien">Saltar al contenido</a>
 
 <style>
-.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--linea)}
-.nav .in{display:flex;align-items:center;gap:20px;height:72px}
-.nav .logo{height:50px;width:auto}
-.menu{margin-left:auto;display:flex;align-items:center;gap:26px;font-weight:600;font-size:14.5px}
-.menu a{text-decoration:none;padding:10px 0;position:relative}
-.menu a:not(.cta)::after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:var(--vino);transition:right .25s}
-.menu a:not(.cta):hover::after{right:0}
-.cta{background:var(--vino);color:#fff!important;padding:12px 20px!important;border-radius:999px;font-weight:700}
+.nav{position:fixed;inset:0 0 auto 0;z-index:30;transition:background .3s,box-shadow .3s}
+.nav .in{display:flex;align-items:center;gap:20px;height:76px}
+.nav .logo{height:52px;width:auto}
+.nav .lc{display:none}
+.nav.solido{background:rgba(255,255,255,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--linea),0 10px 30px rgba(0,0,0,.05)}
+.nav.solido .lb{display:none}.nav.solido .lc{display:block}
+.menu{margin-left:auto;display:flex;align-items:center;gap:6px;font-weight:600;font-size:14.5px}
+.menu a{text-decoration:none;padding:10px 14px;border-radius:999px;color:#fff;transition:background .2s,color .2s}
+.menu a:hover{background:rgba(255,255,255,.12)}
+.nav.solido .menu a{color:var(--ink)}.nav.solido .menu a:hover{background:var(--gris)}
+.nav.solido .menu a.act{color:var(--vino);background:var(--rosa)}
+.menu .cta{margin-left:8px;background:#fff;color:var(--vino)!important;font-weight:700;padding:12px 20px}
+.nav.solido .menu .cta{background:var(--vino);color:#fff!important}
 .burger{display:none;margin-left:auto;width:48px;height:48px;border:0;background:transparent;cursor:pointer;border-radius:12px}
-.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px auto;transition:transform .25s,opacity .25s}
+.burger span{display:block;width:24px;height:2px;background:#fff;margin:5px auto;transition:transform .3s,opacity .3s,background .3s}
+.nav.solido .burger span,.abierto .burger span{background:var(--ink)}
 .abierto .burger span:nth-child(1){transform:translateY(7px) rotate(45deg)}.abierto .burger span:nth-child(2){opacity:0}.abierto .burger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-@media(max-width:860px){.burger{display:block}.menu{position:fixed;inset:72px 0 auto 0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:8px 22px 22px;border-bottom:1px solid var(--linea);box-shadow:0 20px 40px rgba(0,0,0,.08);transform:translateY(-12px);opacity:0;visibility:hidden;transition:.25s}.abierto .menu{transform:none;opacity:1;visibility:visible}.menu a{padding:15px 0;font-size:17px;border-bottom:1px solid var(--linea)}.menu a::after{display:none}.menu .cta{margin-top:16px;text-align:center;border:0}}
+@media(max-width:900px){
+ .burger{display:block;position:relative;z-index:2}
+ .nav.abierto{background:#fff}.nav.abierto .lb{display:none}.nav.abierto .lc{display:block}
+ .menu{position:fixed;inset:76px 0 0 0;flex-direction:column;align-items:stretch;gap:0;background:#fff;padding:12px 22px 32px;opacity:0;visibility:hidden;transform:translateY(-10px);transition:.3s}
+ .abierto .menu{opacity:1;visibility:visible;transform:none}
+ .menu a,.nav.solido .menu a{color:var(--ink);font:700 26px/1.2 "Playfair Display",serif;padding:18px 0;border-radius:0;border-bottom:1px solid var(--linea)}
+ .menu a:hover{background:none}
+ .menu .cta,.nav.solido .menu .cta{margin:24px 0 0;text-align:center;background:var(--vino);color:#fff!important;font:700 17px Montserrat,sans-serif;padding:16px;border-radius:999px;border:0}
+}
 </style>
 <header class="nav" id="nav"><div class="in">
-  <a href="#inicio" aria-label="Brisa Gallegos, inicio"><img class="logo" src="img/logo.png" alt="Brisa Gallegos" width="640" height="470"></a>
+  <a href="#inicio" aria-label="Brisa Gallegos, inicio"><img class="logo lb" src="img/logo-blanco.png" alt="Brisa Gallegos" width="640" height="470"><img class="logo lc" src="img/logo.png" alt="Brisa Gallegos" width="640" height="470"></a>
   <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-  <nav class="menu" id="menu" aria-label="Principal"><a href="#quien">Quién es</a><a href="#causas">Causas</a><a href="#territorio">Territorio</a><a href="#galeria">Galería</a><a class="cta" href="#contacto">Contacto</a></nav>
+  <nav class="menu" id="menu" aria-label="Principal"><a href="#quien">Quién soy</a><a href="#trayectoria">Trayectoria</a><a href="#causas">Causas</a><a href="#territorio">Territorio</a><a href="#galeria">Galería</a><a class="cta" href="#contacto">Contacto</a></nav>
 </div></header>
 
 <style>
 .hero{position:relative;background:var(--vino);color:#fff;overflow:hidden}
-.hero::after{content:"";position:absolute;right:-8%;top:-30%;width:60%;aspect-ratio:1;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
-.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);align-items:center;gap:56px;min-height:min(680px,calc(100svh - 72px));padding-block:56px}
-.hero h1{font:800 italic clamp(50px,7.4vw,98px)/.98 Montserrat,sans-serif;letter-spacing:-.025em}
+.hero .marca{position:absolute;left:-6%;bottom:-18%;width:min(60vw,720px);opacity:.09;pointer-events:none}
+.hero .marca path{fill:none;stroke:#fff;stroke-width:3}
+.hero .in{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);align-items:center;gap:60px;min-height:min(780px,100svh);padding-block:120px 72px}
+.hero .lg{width:clamp(150px,16vw,210px);height:auto;margin-bottom:28px}
+.hero h1{font:800 italic clamp(48px,6.6vw,88px)/.98 Montserrat,sans-serif;letter-spacing:-.025em}
 .hero h1 span{display:block}
-.roles{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
-.roles li{font-weight:700;font-size:14.5px;border:1px solid rgba(255,255,255,.35);padding:8px 14px;border-radius:999px}
-.lema{margin:28px 0 34px;font:700 italic clamp(20px,2.2vw,26px)/1.35 "Playfair Display",serif;max-width:26ch;padding-left:18px;border-left:3px solid #fff}
+.roles{margin:26px 0 0;font-weight:700;font-size:15.5px;line-height:1.7}
+.roles i{font-style:normal;opacity:.55;margin:0 8px}
+.lema{margin:28px 0 36px;font:700 italic clamp(21px,2.3vw,27px)/1.35 "Playfair Display",serif;max-width:24ch;padding-left:20px;border-left:3px solid #fff}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.b{display:inline-flex;align-items:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff;transition:background .2s,color .2s}
-.b:hover{background:rgba(255,255,255,.12)}
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #fff;color:#fff;transition:background .2s,color .2s,transform .2s;cursor:pointer;font-family:inherit;font-size:16px;background:transparent}
+.b:hover{background:rgba(255,255,255,.12);transform:translateY(-1px)}
 .b.w{background:#fff;color:var(--vino)}.b.w:hover{background:var(--rosa)}
+.b svg{width:20px;height:20px;fill:currentColor}
 .foto{position:relative;justify-self:end;width:min(100%,480px);margin:0}
-.foto img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:26px;box-shadow:0 40px 80px rgba(0,0,0,.35)}
-.foto figcaption{position:absolute;left:-22px;bottom:34px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:14px 18px;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.2)}
+.foto::before{content:"";position:absolute;inset:22px -22px -22px 22px;border:2px solid rgba(255,255,255,.4);border-radius:28px}
+.foto img{position:relative;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:28px;box-shadow:0 40px 80px rgba(0,0,0,.35)}
+.foto figcaption{position:absolute;left:-26px;bottom:38px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;padding:14px 20px;border-radius:16px;box-shadow:0 14px 30px rgba(0,0,0,.2)}
 .foto figcaption b{display:block;color:var(--vino);font-size:12.5px}
-@media(max-width:860px){.hero .in{grid-template-columns:1fr;gap:30px;padding-block:28px 48px}.foto{justify-self:center;order:-1;width:min(100%,400px)}.foto img{aspect-ratio:1}.foto figcaption{left:14px;bottom:14px}}
+.bajar{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);color:#fff;opacity:.75;font-size:13px;font-weight:600;text-decoration:none;display:flex;flex-direction:column;align-items:center;gap:6px}
+.bajar i{width:2px;height:28px;background:linear-gradient(#fff,transparent);animation:baja 1.8s infinite}
+@keyframes baja{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media(max-width:900px){.hero .in{grid-template-columns:1fr;gap:34px;padding-block:100px 64px;min-height:auto}.foto{justify-self:center;order:-1;width:min(88%,380px)}.foto::before{inset:14px -14px -14px 14px}.foto figcaption{left:-10px;bottom:20px}.hero .lg{display:none}.bajar{display:none}}
 </style>
-<section class="hero" id="inicio"><div class="in">
-  <div class="rv">
-    <h1>Brisa <span>Gallegos A.</span></h1>
-    <ul class="roles"><li>Socióloga</li><li>Luchadora social</li><li>Enlace distrital</li></ul>
-    <p class="lema">Territorio, organización y cercanía con la gente.</p>
-    <div class="btns"><a class="b w" href="#quien">Conóceme</a><a class="b" href="#contacto">Contacto</a></div>
+<section class="hero" id="inicio">
+  <svg class="marca" viewBox="-6 -6 612 643" aria-hidden="true"><path d="{{DIST}}"/></svg>
+  <div class="in">
+    <div>
+      <img class="lg rv" src="img/logo-blanco.png" alt="" width="640" height="470">
+      <h1 class="rv d1">Brisa <span>Gallegos A.</span></h1>
+      <p class="roles rv d2">Socióloga <i>·</i> Luchadora&nbsp;social <i>·</i> Enlace&nbsp;distrital</p>
+      <p class="lema rv d2">Territorio, organización y cercanía con la gente.</p>
+      <div class="btns rv d3"><a class="b w" href="#quien">Conóceme</a><a class="b" href="#contacto">Escríbeme</a></div>
+    </div>
+    <figure class="foto rv d1"><img src="img/retrato.jpg" alt="Brisa Gallegos con gorra y chaleco del equipo territorial" width="900" height="900" fetchpriority="high"><figcaption><b>Distrito 02</b>Cuauhtémoc, CDMX</figcaption></figure>
   </div>
-  <figure class="foto rv"><img src="img/retrato.jpg" alt="Brisa Gallegos con gorra y chaleco del equipo territorial" width="900" height="900" fetchpriority="high"><figcaption><b>Distrito 02</b>Cuauhtémoc, CDMX</figcaption></figure>
-</div></section>
+  <a class="bajar" href="#quien" aria-label="Ir a quién soy">Conóceme<i></i></a>
+</section>
 
 <style>
-.quien{padding:100px 0}
-.quien .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center}
+.quien{padding:110px 0 90px}
+.quien .in{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:72px;align-items:center}
+.quien .ph2{position:relative;margin:0}
+.quien .ph2 img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 20%;border-radius:26px}
+.quien .ph2 p{position:absolute;right:-20px;bottom:-24px;margin:0;max-width:250px;background:var(--vino);color:#fff;border-radius:20px;padding:20px 22px;font:700 italic 19px/1.35 "Playfair Display",serif;box-shadow:0 20px 40px rgba(101,29,50,.3)}
 .quien .big{font:700 clamp(22px,2.4vw,28px)/1.4 "Playfair Display",serif;margin:22px 0}
-.quien p{color:var(--sub);margin:0 0 16px;max-width:58ch}
-.tray{background:var(--gris);border-radius:24px;padding:34px}
-.tray h3{font-size:18px;font-weight:800;margin-bottom:18px}
-.tray ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.tray li{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px 18px;font-weight:700}
-.tray li i{flex:none;width:10px;height:10px;border-radius:50%;background:var(--vino)}
-.pend{margin:18px 0 0;font-size:13.5px;color:var(--sub);border-left:3px solid var(--vino);padding-left:12px}
-@media(max-width:860px){.quien{padding:64px 0}.quien .in{grid-template-columns:1fr;gap:32px}}
+.quien .txt p{color:var(--sub);margin:0 0 16px;max-width:58ch}
+.firma{margin-top:26px;display:flex;align-items:center;gap:14px;font-weight:700}
+.firma img{height:60px;width:auto}
+@media(max-width:900px){.quien{padding:70px 0}.quien .in{grid-template-columns:1fr;gap:56px}.quien .ph2{max-width:420px;width:92%}.quien .ph2 p{right:-8%;font-size:17px}}
 </style>
 <section class="quien" id="quien"><div class="in">
-  <div class="rv">
-    <span class="eti">Quién es</span>
+  <figure class="ph2 rv"><img src="img/identidad.jpg" alt="Brisa Gallegos con traje típico frente al Monumento a la Revolución" width="880" height="880"><p>Cercanía, identidad y compromiso social.</p></figure>
+  <div class="txt rv d1">
+    <span class="eti">Quién soy</span>
     <h2>Cercanía, trayectoria y territorio</h2>
-    <p class="big">Soy Brisa Gallegos A., socióloga, luchadora social y enlace distrital. Detrás de cada encuentro hay personas, historias y un compromiso con el trabajo colectivo.</p>
+    <p class="big">Soy Brisa Gallegos A., socióloga, luchadora social y enlace distrital en el Distrito 02 de la Ciudad de México.</p>
+    <p>Detrás de cada encuentro hay personas, historias y un compromiso con el trabajo colectivo.</p>
     <p>Con experiencia, vocación social y cercanía con la comunidad, seguimos construyendo espacios de organización y participación.</p>
-    <p>Porque el trabajo en equipo y la escucha son fundamentales para mantenernos cerca de la gente.</p>
+    <p>Creo que el trabajo en equipo y la escucha son fundamentales para mantenernos cerca de la gente.</p>
+    <div class="firma"><img src="img/logo.png" alt="" width="640" height="470"><span>Territorio · Organización · Cercanía</span></div>
   </div>
-  <aside class="tray rv">
-    <h3>Mi perfil</h3>
-    <ul><li><i></i>Socióloga</li><li><i></i>Luchadora social</li><li><i></i>Enlace distrital · Distrito 02</li></ul>
-    <p class="pend">Trayectoria detallada (fechas, cargos y logros): pendiente de validación con Brisa.</p>
-  </aside>
 </div></section>
 
 <style>
-.causas{background:var(--ink);color:#fff;padding:96px 0}
+.tray{padding:90px 0;background:var(--gris)}
+.tray .cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px;margin-bottom:44px}
+.tray .cab p{margin:0;color:var(--sub);max-width:46ch}
+.linea{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;position:relative}
+.linea::before{content:"";position:absolute;left:0;right:0;top:27px;height:2px;background:linear-gradient(90deg,var(--vino),rgba(101,29,50,.15))}
+.hito{position:relative}
+.hito .n{width:56px;height:56px;border-radius:50%;background:var(--vino);color:#fff;display:grid;place-items:center;border:6px solid var(--gris);position:relative}
+.hito .n svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.hito .c{margin-top:18px;background:#fff;border-radius:20px;padding:24px;height:calc(100% - 74px)}
+.hito small{display:block;font-weight:700;color:var(--vino);font-size:13px;margin-bottom:6px}
+.hito h3{font-size:19px;font-weight:800;margin-bottom:10px}
+.hito p{margin:0;color:var(--sub);font-size:15px}
+.pend{margin:28px 0 0;font-size:13.5px;color:var(--sub)}
+@media(max-width:900px){.tray{padding:70px 0}.linea{grid-template-columns:1fr;gap:0}.linea::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(var(--vino),rgba(101,29,50,.15))}.hito{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;padding-bottom:18px}.hito .c{margin:0;height:auto}}
+</style>
+<section class="tray" id="trayectoria"><div class="in">
+  <div class="cab rv"><div><span class="eti">Trayectoria</span><h2>Mi camino en el trabajo social</h2></div><p>Mi formación y mi experiencia están al servicio de la organización y la participación de la comunidad.</p></div>
+  <div class="linea" id="linea"></div>
+  <p class="pend rv">Fechas, cargos anteriores y logros específicos: pendientes de validación.</p>
+</div></section>
+
+<style>
+.causas{background:var(--ink);color:#fff;padding:100px 0}
 .causas .eti{color:#e3a9bb}
 .causas .sub{color:#cfc6c9;margin:14px 0 44px;max-width:52ch}
 .grid6{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.grid6 div{background:#211c1d;border:1px solid #2f2829;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:18px;transition:transform .25s,border-color .25s}
-.grid6 div:hover{transform:translateY(-4px);border-color:var(--vino)}
-.grid6 span{width:54px;height:54px;border-radius:14px;background:var(--vino);display:grid;place-items:center}
+.grid6 div{background:#211c1d;border:1px solid #2f2829;border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:20px;transition:transform .3s,border-color .3s,background .3s,opacity .8s}
+.grid6 div:hover{transform:translateY(-4px);border-color:var(--vino);background:#2a2022}
+.grid6 span{width:56px;height:56px;border-radius:16px;background:var(--vino);display:grid;place-items:center}
 .grid6 svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .grid6 b{font-size:19px;font-weight:700}
-@media(max-width:860px){.causas{padding:64px 0}.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 div{padding:20px}.grid6 b{font-size:16px}}
+@media(max-width:900px){.causas{padding:70px 0}.grid6{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.grid6 div{padding:20px;gap:14px}.grid6 b{font-size:16px}}
 </style>
 <section class="causas" id="causas"><div class="in">
   <div class="rv"><span class="eti">Causas</span><h2>Causas que impulso</h2>
   <p class="sub">Los temas que acompañan mi trabajo en el distrito.</p></div>
-  <div class="grid6 rv" id="grid6"></div>
+  <div class="grid6" id="grid6"></div>
 </div></section>
 
 <style>
-.terr{padding:100px 0;background:var(--gris)}
-.terr .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:56px;align-items:center}
-.mapa-box{background:#fff;border-radius:28px;padding:28px;box-shadow:0 20px 50px rgba(101,29,50,.08)}
+.terr{padding:100px 0}
+.terr .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:60px;align-items:center}
+.mapa-box{background:var(--gris);border-radius:28px;padding:30px}
 .mapa{width:100%;height:auto;display:block}
-.mapa .s{fill:#f3e6ea;stroke:#fff;stroke-width:1.2}
+.mapa .s{fill:#ecdce1;stroke:#fff;stroke-width:1.2}
 .mapa .d{fill:none;stroke:var(--vino);stroke-width:4;stroke-linejoin:round}
 .mapa-box small{display:block;margin-top:14px;font-size:13px;color:var(--sub)}
 .terr p{color:var(--sub);max-width:50ch}
 .cifras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:30px}
-.cifras div{background:#fff;border-radius:18px;padding:20px}
+.cifras div{border:1px solid var(--linea);border-radius:18px;padding:20px}
 .cifras b{display:block;font:700 clamp(30px,3.4vw,40px)/1 "Playfair Display",serif;color:var(--vino)}
 .cifras span{display:block;margin-top:8px;font-weight:600;font-size:13.5px;color:var(--sub);line-height:1.35}
-@media(max-width:860px){.terr{padding:64px 0}.terr .in{grid-template-columns:1fr;gap:28px}.mapa-box{padding:16px}}
+@media(max-width:900px){.terr{padding:70px 0}.terr .in{grid-template-columns:1fr;gap:30px}.mapa-box{padding:16px}}
 </style>
 <section class="terr" id="territorio"><div class="in">
   <div class="mapa-box rv">
@@ -156,10 +204,10 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
     </svg>
     <small>Contorno y secciones: cartografía electoral del INE.</small>
   </div>
-  <div class="rv">
+  <div class="rv d1">
     <span class="eti">Territorio</span>
-    <h2>Distrito 02 de la Ciudad de México</h2>
-    <p>Mi trabajo de organización territorial está en el Distrito electoral federal 02, de la mano de mi equipo y de las vecinas y vecinos.</p>
+    <h2>Mi territorio: el Distrito 02</h2>
+    <p>Mi trabajo de organización territorial está en el Distrito electoral federal 02 de la Ciudad de México, de la mano de mi equipo y de las vecinas y vecinos.</p>
     <div class="cifras">
       <div><b>02</b><span>Distrito electoral federal</span></div>
       <div><b>369</b><span>Secciones electorales</span></div>
@@ -169,93 +217,103 @@ html{scroll-behavior:smooth;scroll-padding-top:76px}
 </div></section>
 
 <style>
-.gal{padding:100px 0}
-.gal .lay{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:18px;margin-top:40px;align-items:start}
-.col{display:grid;gap:18px}
-.ph{margin:0;border-radius:22px;overflow:hidden;position:relative;background:#eee;cursor:zoom-in;border:0;padding:0;display:block;width:100%}
-.ph img{width:100%;height:auto;transition:transform .5s}
-.ph:hover img{transform:scale(1.03)}
-.ph span{position:absolute;left:14px;bottom:14px;background:rgba(22,22,22,.85);color:#fff;font:700 13.5px Montserrat,sans-serif;padding:8px 14px;border-radius:10px}
-.vid{border-radius:22px;overflow:hidden;background:#000;margin:0}
-.vid video{width:100%;aspect-ratio:9/16;display:block;object-fit:cover}
-.vid figcaption{background:var(--vino);color:#fff;font-weight:700;font-size:14px;padding:14px 18px}
-dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px)}
-dialog::backdrop{background:rgba(10,6,7,.88)}
-dialog img{max-height:86vh;width:auto;border-radius:16px}
-dialog button{position:fixed;top:16px;right:16px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;font-size:24px;cursor:pointer}
-@media(max-width:860px){.gal{padding:64px 0}.gal .lay{grid-template-columns:1fr}.vid{max-width:420px;justify-self:center;width:100%}}
+.gal{padding:100px 0;background:var(--vino2);color:#fff}
+.gal .eti{color:#e3a9bb}
+.gal .cab{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px}
+.gal .cab p{margin:0;color:#e9d3da;font:700 italic 20px "Playfair Display",serif}
+.mos{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:150px;gap:16px;margin-top:40px}
+.ph{margin:0;border-radius:22px;overflow:hidden;position:relative;background:#2a1018;cursor:zoom-in;border:0;padding:0;display:block;width:100%;height:100%}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.ph:hover img{transform:scale(1.05)}
+.ph span{position:absolute;left:14px;bottom:14px;background:rgba(22,22,22,.82);color:#fff;font:700 13.5px Montserrat,sans-serif;padding:8px 14px;border-radius:10px}
+.g1{grid-column:1/8;grid-row:1/3}.g2{grid-column:1/5;grid-row:3/5}.g3{grid-column:5/8;grid-row:3/5}
+.vid{grid-column:8/13;grid-row:1/5;border-radius:22px;overflow:hidden;background:#000;margin:0;position:relative}
+.vid video{width:100%;height:100%;display:block;object-fit:cover}
+@media(max-width:900px){.gal{padding:70px 0}.mos{grid-template-columns:1fr 1fr;grid-auto-rows:auto;gap:12px}.g1{grid-column:1/-1;grid-row:auto;aspect-ratio:16/9}.g2,.g3{grid-column:auto;grid-row:auto;aspect-ratio:1}.vid{grid-column:1/-1;grid-row:auto;aspect-ratio:9/16;max-height:80vh}}
+dialog{border:0;padding:0;background:transparent;max-width:100vw;max-height:100vh;width:100vw;height:100vh}
+dialog[open]{display:grid;place-items:center}
+dialog::backdrop{background:rgba(10,6,7,.92)}
+dialog img{max-height:84vh;max-width:92vw;width:auto;border-radius:16px}
+dialog .x,dialog .ar{position:fixed;width:52px;height:52px;border-radius:50%;border:0;background:#fff;color:var(--ink);font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+dialog .x{top:18px;right:18px}dialog .ar{top:50%;transform:translateY(-50%)}#prev{left:18px}#next{right:18px}
+dialog p{position:fixed;bottom:18px;left:0;right:0;text-align:center;color:#fff;font-weight:700;margin:0}
 </style>
 <section class="gal" id="galeria"><div class="in">
-  <div class="rv"><span class="eti">Galería</span><h2>En territorio, con la gente</h2></div>
-  <div class="lay">
-    <div class="col rv">
-      <button class="ph" data-src="img/equipo.jpg" data-alt="Equipo territorial del Distrito 02 con el puño en alto"><img src="img/equipo.jpg" alt="Equipo territorial del Distrito 02 con el puño en alto" width="869" height="507"><span>Equipo del Distrito 02</span></button>
-      <button class="ph" data-src="img/recorrido.jpg" data-alt="Brisa Gallegos con vecinas y vecinos en el Zócalo"><img src="img/recorrido.jpg" alt="Brisa Gallegos con vecinas y vecinos en el Zócalo" width="1400" height="1050"><span>Con vecinas y vecinos</span></button>
-    </div>
-    <figure class="vid rv"><video src="reel.mp4" poster="img/reel.jpg" controls playsinline preload="metadata"></video><figcaption>Video · Brisa Gallegos A.</figcaption></figure>
+  <div class="cab rv"><div><span class="eti">Galería</span><h2>En territorio, con la gente</h2></div><p>El trabajo colectivo también construye comunidad.</p></div>
+  <div class="mos rv d1">
+    <button class="ph g1" data-i="0"><img src="img/equipo.jpg" alt="Equipo territorial del Distrito 02 con el puño en alto" width="869" height="507"><span>Equipo del Distrito 02</span></button>
+    <button class="ph g2" data-i="1"><img src="img/recorrido.jpg" alt="Brisa Gallegos con vecinas y vecinos en el Zócalo" width="1400" height="1050"><span>Con vecinas y vecinos</span></button>
+    <button class="ph g3" data-i="2"><img src="img/identidad.jpg" alt="Brisa Gallegos con traje típico frente al Monumento a la Revolución" width="880" height="880" style="object-position:50% 20%"><span>Identidad</span></button>
+    <figure class="vid"><video src="reel.mp4" poster="img/reel.jpg" controls playsinline preload="metadata" aria-label="Video de presentación de Brisa Gallegos"></video></figure>
   </div>
 </div></section>
-<dialog id="dlg" aria-label="Fotografía ampliada"><button id="cerrar" aria-label="Cerrar">×</button><img id="dimg" alt=""></dialog>
+<dialog id="dlg" aria-label="Fotografía ampliada"><button class="x" id="cerrar" aria-label="Cerrar">×</button><button class="ar" id="prev" aria-label="Foto anterior">‹</button><img id="dimg" alt=""><button class="ar" id="next" aria-label="Foto siguiente">›</button><p id="dtxt"></p></dialog>
 
 <style>
-.cont{background:var(--vino);color:#fff;padding:96px 0}
-.cont .eti{color:var(--rosa)}
-.cont .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.cont p{color:#f3dfe5;max-width:44ch}
-.canales{display:grid;gap:12px;margin-top:28px}
-.canal{display:flex;align-items:center;gap:16px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:16px 18px;text-decoration:none}
-.canal svg{flex:none;width:28px;height:28px;fill:#fff}
-.canal b{display:block}.canal small{color:#f3dfe5}
-a.canal:hover{background:rgba(255,255,255,.14)}
-form{background:#fff;color:var(--ink);border-radius:26px;padding:30px;display:grid;gap:14px;box-shadow:0 30px 60px rgba(0,0,0,.25)}
-form h3{font-size:20px;font-weight:800}
+.cont{padding:100px 0;background:#fff}
+.cont .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:start}
+.cont .lead{color:var(--sub);max-width:44ch;margin:16px 0 0}
+.canales{display:grid;gap:12px;margin-top:30px}
+.canal{display:flex;align-items:center;gap:16px;border:1px solid var(--linea);border-radius:20px;padding:18px 20px;text-decoration:none;transition:border-color .2s,transform .2s,box-shadow .2s;background:#fff}
+a.canal[href]:hover{border-color:var(--vino);transform:translateY(-2px);box-shadow:0 14px 30px rgba(101,29,50,.1)}
+.canal .ic{flex:none;width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--vino)}
+.canal .ic svg{width:26px;height:26px;fill:#fff}
+.canal b{display:block;font-size:16.5px}.canal small{color:var(--sub);font-size:14px}
+.canal .fl{margin-left:auto;color:var(--vino);font-size:22px}
+.canal.off{opacity:.6}.canal.off .fl{display:none}
+form{background:var(--vino);color:#fff;border-radius:28px;padding:32px;display:grid;gap:14px}
+form h3{font:700 24px "Playfair Display",serif}
+form .ex{margin:0 0 4px;color:#f3dfe5;font-size:14.5px}
 label{font-weight:700;font-size:14px;display:grid;gap:6px}
-input,textarea{font:inherit;font-size:16px;border:1.5px solid #d9d0d3;border-radius:12px;padding:12px 14px;min-height:50px;color:var(--ink);background:#fff}
-form button{font:inherit;font-weight:700;min-height:52px;border:0;border-radius:999px;background:var(--vino);color:#fff;cursor:pointer}
-#aviso{margin:0;font-size:14px;font-weight:600;color:var(--vino)}
-@media(max-width:860px){.cont{padding:64px 0}.cont .in{grid-template-columns:1fr}form{padding:22px}}
+input,textarea{font:inherit;font-size:16px;border:0;border-radius:12px;padding:13px 14px;min-height:50px;color:var(--ink);background:#fff}
+textarea{resize:vertical}
+form .b{width:100%;margin-top:6px}
+#aviso{margin:0;font-size:14px;font-weight:600;color:#fff;min-height:1em}
+@media(max-width:900px){.cont{padding:70px 0}.cont .in{grid-template-columns:1fr;gap:36px}form{padding:24px}}
 </style>
 <section class="cont" id="contacto"><div class="in">
   <div class="rv">
     <span class="eti">Contacto</span>
     <h2>Escríbeme</h2>
-    <p>Cuéntame qué pasa en tu colonia o cómo quieres sumarte al trabajo en el distrito.</p>
+    <p class="lead">Cuéntame qué pasa en tu colonia o cómo quieres sumarte al trabajo en el distrito.</p>
     <div class="canales">
-      <a class="canal" href="https://www.facebook.com/search/top?q=Brisa%20Gallegos%20A." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.8.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5z"/></svg><span><b>Facebook</b><small>Brisa Gallegos A.</small></span></a>
-      <div class="canal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4z"/></svg><span><b>WhatsApp</b><small>Número pendiente de confirmar</small></span></div>
+      <a class="canal" id="cWa" href="#" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15l-1.4 5 5.2-1.4A10 10 0 1 0 12 2zm0 2a8 8 0 1 1-4.1 14.9l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 0 1 12 4zm-3 4c-.3 0-.7.1-.9.5-.3.4-1 1-1 2.4s1 2.8 1.2 3c.1.2 2 3.2 5 4.4 2.5 1 3 .8 3.5.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4l-.5-.3-1.7-.8c-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.3-.8-.7-1.3-1.5-1.4-1.8-.2-.2 0-.4.1-.5l.4-.5.3-.4v-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4z"/></svg></span><span><b>WhatsApp</b><small id="waTxt">Escríbeme directo</small></span><span class="fl">→</span></a>
+      <a class="canal" href="{{FB}}" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8V6.5c0-.8.5-1 1-1h2V2h-3c-3 0-4 2-4 4.3V8H7.5v3.5H10V22h4V11.5h2.8l.5-3.5z"/></svg></span><span><b>Facebook</b><small>Brisa Gallegos A.</small></span><span class="fl">→</span></a>
     </div>
   </div>
-  <form id="f" class="rv" novalidate>
-    <h3>Envía un mensaje</h3>
+  <form id="f" class="rv d1" novalidate>
+    <h3>Envíame un mensaje</h3>
+    <p class="ex">Se abrirá WhatsApp con tu mensaje listo para enviar.</p>
     <label>Nombre<input id="nom" autocomplete="name"></label>
     <label>Colonia<input id="col" autocomplete="address-level3"></label>
     <label>Mensaje<textarea id="msg" rows="4"></textarea></label>
-    <button type="submit">Enviar mensaje</button>
+    <button class="b w" type="submit"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z"/></svg>Enviar por WhatsApp</button>
     <p id="aviso" role="status"></p>
   </form>
 </div></section>
 
 <style>
-footer{background:var(--ink);color:#cfc6c9;padding:56px 0 28px}
-footer .top{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(2,minmax(0,1fr));gap:32px;padding-bottom:32px;border-bottom:1px solid #2f2829}
-footer img{height:70px;width:auto;margin-bottom:14px}
-footer h4{color:#fff;margin:0 0 12px;font-size:14.5px}
-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+footer{background:var(--ink);color:#cfc6c9;padding:64px 0 28px}
+footer .top{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px;padding-bottom:36px;border-bottom:1px solid #2f2829}
+footer img{height:78px;width:auto;margin-bottom:16px}
+footer h4{color:#fff;margin:0 0 14px;font-size:14.5px}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:10px}
 footer a{text-decoration:none}footer a:hover{color:#fff}
-footer .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:22px;font-size:13.5px}
-@media(max-width:860px){footer .top{grid-template-columns:1fr 1fr}footer .top>div:first-child{grid-column:1/-1}}
+footer .bot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:24px;font-size:13.5px}
+@media(max-width:900px){footer .top{grid-template-columns:1fr 1fr}footer .top>div:first-child{grid-column:1/-1}}
 </style>
 <footer><div class="in">
   <div class="top">
-    <div><img src="img/logo-blanco.png" alt="Brisa Gallegos" width="640" height="470"><p style="margin:0">Territorio · Organización · Cercanía</p></div>
-    <div><h4>Secciones</h4><ul><li><a href="#quien">Quién es</a></li><li><a href="#causas">Causas</a></li><li><a href="#territorio">Territorio</a></li><li><a href="#galeria">Galería</a></li></ul></div>
-    <div><h4>Contacto</h4><ul><li><a href="https://www.facebook.com/search/top?q=Brisa%20Gallegos%20A." target="_blank" rel="noopener">Facebook</a></li><li>Distrito 02 · Cuauhtémoc, CDMX</li></ul></div>
+    <div><img src="img/logo-blanco.png" alt="Brisa Gallegos" width="640" height="470"><p style="margin:0;max-width:34ch">Socióloga, luchadora social y enlace distrital. Territorio, organización y cercanía con la gente.</p></div>
+    <div><h4>Secciones</h4><ul><li><a href="#quien">Quién soy</a></li><li><a href="#trayectoria">Trayectoria</a></li><li><a href="#causas">Causas</a></li><li><a href="#territorio">Territorio</a></li><li><a href="#galeria">Galería</a></li></ul></div>
+    <div><h4>Contacto</h4><ul><li><a id="fWa" href="#contacto">WhatsApp</a></li><li><a href="{{FB}}" target="_blank" rel="noopener">Facebook</a></li><li>Distrito 02 · Cuauhtémoc, CDMX</li></ul></div>
   </div>
-  <div class="bot"><span>© <span id="anio">2026</span> Brisa Gallegos A.</span><span>Sitio en revisión</span></div>
+  <div class="bot"><span>© <span id="anio">2026</span> Brisa Gallegos A.</span><a href="#inicio">Volver arriba ↑</a></div>
 </div></footer>
 
 <script>
 {
+const WHATSAPP='{{WA}}';
 const $=i=>document.getElementById(i);
 const ic={
   org:'<circle cx="12" cy="7" r="3"/><circle cx="5" cy="9" r="2.2"/><circle cx="19" cy="9" r="2.2"/><path d="M6 20v-2a6 6 0 0 1 12 0v2M1.5 18a3.5 3.5 0 0 1 4.5-3.3M22.5 18a3.5 3.5 0 0 0-4.5-3.3"/>',
@@ -263,21 +321,55 @@ const ic={
   amb:'<path d="M5 19c8 0 14-6 14-15-9 0-15 6-15 13 0 1 0 1.5 1 2z"/><path d="M5 19c3-5 6-8 10-10"/>',
   igu:'<circle cx="12" cy="8" r="5"/><path d="M12 13v8M9 18h6"/>',
   cul:'<path d="M3 10l9-6 9 6M5 10v8M9.5 10v8M14.5 10v8M19 10v8M3 21h18"/>',
-  tur:'<path d="M2 20l7-10 4 6 3-4 6 8z"/><path d="M17 3a3 3 0 0 1 3 3c0 2.5-3 5-3 5s-3-2.5-3-5a3 3 0 0 1 3-3z"/>'
+  tur:'<path d="M2 20l7-10 4 6 3-4 6 8z"/><path d="M17 3a3 3 0 0 1 3 3c0 2.5-3 5-3 5s-3-2.5-3-5a3 3 0 0 1 3-3z"/>',
+  lib:'<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2zM4 21V5"/>',
+  cor:'<path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/>',
+  pin:'<path d="M12 21s-6-5.4-6-11a6 6 0 0 1 12 0c0 5.6-6 11-6 11z"/><circle cx="12" cy="10" r="2.2"/>',
+  eq:'<circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20v-1a6 6 0 0 1 12 0v1M15 20v-1a4 4 0 0 1 6-3.4"/>'
 };
+const hitos=[
+  ['lib','Formación','Socióloga','Mi formación como socióloga me da herramientas para entender a la comunidad y trabajar con ella.'],
+  ['cor','Compromiso','Luchadora social','Con vocación social y cercanía con la comunidad, seguimos construyendo espacios de organización y participación.'],
+  ['pin','Responsabilidad','Enlace distrital','Soy enlace en el Distrito 02 de la Ciudad de México, en Cuauhtémoc.'],
+  ['eq','Forma de trabajo','Trabajo colectivo','El trabajo en equipo y la escucha son fundamentales para mantenernos cerca de la gente.']
+];
+$('linea').innerHTML=hitos.map(([k,s,t,p],i)=>`<div class="hito rv d${i}"><span class="n"><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></span><div class="c"><small>${s}</small><h3>${t}</h3><p>${p}</p></div></div>`).join('');
 const causas=[['org','Organización territorial'],['ges','Gestión social'],['amb','Medio ambiente'],['igu','Igualdad de género'],['cul','Cultura'],['tur','Turismo']];
-$('grid6').innerHTML=causas.map(([k,t])=>`<div><span><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></span><b>${t}</b></div>`).join('');
+$('grid6').innerHTML=causas.map(([k,t],i)=>`<div class="rv d${i%3}"><span><svg viewBox="0 0 24 24" aria-hidden="true">${ic[k]}</svg></span><b>${t}</b></div>`).join('');
 $('anio').textContent=new Date().getFullYear();
+
 const nav=$('nav'),bur=$('burger');
-bur.addEventListener('click',()=>{const a=nav.classList.toggle('abierto');bur.setAttribute('aria-expanded',a);bur.setAttribute('aria-label',a?'Cerrar menú':'Abrir menú')});
-$('menu').addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('abierto');bur.setAttribute('aria-expanded','false')}});
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('si');io.unobserve(e.target)}}),{threshold:.12});
+const solido=()=>nav.classList.toggle('solido',scrollY>40);solido();addEventListener('scroll',solido,{passive:true});
+const cerrarMenu=()=>{nav.classList.remove('abierto');bur.setAttribute('aria-expanded','false');bur.setAttribute('aria-label','Abrir menú');document.body.style.overflow=''};
+bur.addEventListener('click',()=>{const a=nav.classList.toggle('abierto');bur.setAttribute('aria-expanded',a);bur.setAttribute('aria-label',a?'Cerrar menú':'Abrir menú');document.body.style.overflow=a?'hidden':''});
+$('menu').addEventListener('click',e=>{if(e.target.closest('a'))cerrarMenu()});
+addEventListener('keydown',e=>{if(e.key==='Escape')cerrarMenu()});
+const links=[...document.querySelectorAll('.menu a:not(.cta)')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==='#'+e.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(s=>spy.observe(s));
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('si');io.unobserve(e.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-const dlg=$('dlg');
-document.querySelectorAll('.ph').forEach(b=>b.addEventListener('click',()=>{$('dimg').src=b.dataset.src;$('dimg').alt=b.dataset.alt;dlg.showModal()}));
+
+const fotos=[...document.querySelectorAll('.ph')].map(b=>({src:b.querySelector('img').src,alt:b.querySelector('img').alt,t:b.querySelector('span').textContent}));
+const dlg=$('dlg');let cur=0;
+const ver=i=>{cur=(i+fotos.length)%fotos.length;$('dimg').src=fotos[cur].src;$('dimg').alt=fotos[cur].alt;$('dtxt').textContent=fotos[cur].t+' · '+(cur+1)+' / '+fotos.length};
+document.querySelectorAll('.ph').forEach(b=>b.addEventListener('click',()=>{ver(+b.dataset.i);dlg.showModal()}));
 $('cerrar').addEventListener('click',()=>dlg.close());
+$('prev').addEventListener('click',()=>ver(cur-1));$('next').addEventListener('click',()=>ver(cur+1));
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
-$('f').addEventListener('submit',e=>{e.preventDefault();$('aviso').textContent='El envío de mensajes todavía no está activo. Por ahora escríbeme por Facebook.'});
+dlg.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')ver(cur-1);if(e.key==='ArrowRight')ver(cur+1)});
+
+const wa=WHATSAPP.replace(/\D/g,'');
+const waUrl=t=>'https://wa.me/'+wa+(t?'?text='+encodeURIComponent(t):'');
+if(wa){$('cWa').href=waUrl('Hola Brisa, te escribo desde tu página web.');$('fWa').href=$('cWa').href;$('fWa').target='_blank';$('fWa').rel='noopener'}
+else{$('cWa').classList.add('off');$('cWa').removeAttribute('href');$('waTxt').textContent='Número por confirmar'}
+$('f').addEventListener('submit',e=>{
+  e.preventDefault();const n=$('nom').value.trim(),c=$('col').value.trim(),m=$('msg').value.trim();
+  if(!n||!m){$('aviso').textContent='Escribe tu nombre y tu mensaje.';return}
+  if(!wa){$('aviso').textContent='El WhatsApp todavía no está configurado. Por ahora escríbeme por Facebook.';return}
+  window.open(waUrl(`Hola Brisa, soy ${n}${c?' de la colonia '+c:''}.\n\n${m}`),'_blank','noopener');
+  $('aviso').textContent='Se abrió WhatsApp con tu mensaje. Solo toca enviar.';
+});
 }
 </script>
 </body>
