@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://contactosistems-del.github.io/brisa-gallegos-web/sitemap.xml
+Sitemap: https://brisa-gallegos.pages.dev/sitemap.xml
